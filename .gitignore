@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Respaldos locales
+*.bak
+*.bak2
+*.save
+editor_antes_*.py
+editor_backup*.py
+
+# Java compilado
+*.class
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales
+*.tmp
+*.log
